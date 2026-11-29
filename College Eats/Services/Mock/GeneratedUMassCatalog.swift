@@ -72,7 +72,7 @@ enum GeneratedUMassCatalog {
     // Worcester — scraped Lunch menu from UMass Dining
     private static let worcesterMenu: [MenuCategory] = [
         MenuCategory(id: "wc-soups", locationId: "d0000000-0000-4000-8000-000000000001", name: "Soups", sortOrder: 0, items: [
-            genItem("wc-i0-0", "wc-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("wc-i0-0", "wc-soups", "Chana Masala Cauliflower Soup", "From today's lunch menu · Soups", 450, [.halal]),
             genItem("wc-i0-1", "wc-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
         ]),
         MenuCategory(id: "wc-grill-station", locationId: "d0000000-0000-4000-8000-000000000001", name: "Grill Station", sortOrder: 1, items: [

@@ -69,7 +69,7 @@ insert into public.menu_categories (id, location_id, name, sort_order) values
   ('c0000000-0000-4000-8000-000000001313', 'd0000000-0000-4000-8000-000000000004', 'Street Food', 14);
 
 insert into public.menu_items (id, category_id, name, description, price_cents, tags, image_url, is_available) values
-  ('e0000000-0000-4000-8000-000000000200', 'c0000000-0000-4000-8000-000000001000', 'Butternut Ginger Soup', 'From today''s lunch menu · Soups', 450, '{halal,vegetarian}', null, true),
+  ('e0000000-0000-4000-8000-000000000200', 'c0000000-0000-4000-8000-000000001000', 'Chana Masala Cauliflower Soup', 'From today''s lunch menu · Soups', 450, '{halal}', null, true),
   ('e0000000-0000-4000-8000-000000000201', 'c0000000-0000-4000-8000-000000001000', 'Native Three Sisters Soup', 'From today''s lunch menu · Soups', 450, '{halal}', null, true),
   ('e0000000-0000-4000-8000-000000000202', 'c0000000-0000-4000-8000-000000001001', 'Baked Rotisserie Chicken', 'From today''s lunch menu · Grill Station', 950, '{halal}', null, true),
   ('e0000000-0000-4000-8000-000000000203', 'c0000000-0000-4000-8000-000000001001', 'Black Bean Burger', 'From today''s lunch menu · Grill Station', 950, '{halal}', null, true),
