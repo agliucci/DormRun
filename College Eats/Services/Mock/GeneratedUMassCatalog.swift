@@ -155,10 +155,153 @@ enum GeneratedUMassCatalog {
 
     // Franklin — scraped Lunch menu from UMass Dining
     private static let franklinMenu: [MenuCategory] = [
+        MenuCategory(id: "fr-breakfast-entrees", locationId: "d0000000-0000-4000-8000-000000000002", name: "Breakfast Entrees", sortOrder: 0, items: [
+            genItem("fr-i0-0", "fr-breakfast-entrees", "Chicken Congee", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("fr-i0-1", "fr-breakfast-entrees", "Chinese Twist Cruller", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("fr-i0-2", "fr-breakfast-entrees", "Hot Oatmeal", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("fr-i0-3", "fr-breakfast-entrees", "Make Your Own Waffles", "From today's lunch menu · Breakfast Entrees", 795, [.halal, .vegetarian]),
+            genItem("fr-i0-4", "fr-breakfast-entrees", "Omelet Station", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("fr-i0-5", "fr-breakfast-entrees", "PILLSBURY Cinnamon Roll", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("fr-i0-6", "fr-breakfast-entrees", "Red Potato Home Fries", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("fr-i0-7", "fr-breakfast-entrees", "Rstd Tomato, Bean & Mushroom Breakfast", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("fr-i0-8", "fr-breakfast-entrees", "Scrambled Eggs", "From today's lunch menu · Breakfast Entrees", 795, [.halal, .vegetarian]),
+            genItem("fr-i0-9", "fr-breakfast-entrees", "Sliced Kielbasa", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("fr-i0-10", "fr-breakfast-entrees", "Tofu Scramble", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+        ]),
+        MenuCategory(id: "fr-breakfast-pastries", locationId: "d0000000-0000-4000-8000-000000000002", name: "Breakfast Pastries", sortOrder: 1, items: [
+            genItem("fr-i1-0", "fr-breakfast-pastries", "Chocolate Chip Scones", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
+            genItem("fr-i1-1", "fr-breakfast-pastries", "Mini Cinnamon Bun", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "fr-gf-hot-breakfast", locationId: "d0000000-0000-4000-8000-000000000002", name: "GF Hot Breakfast", sortOrder: 2, items: [
+            genItem("fr-i2-0", "fr-gf-hot-breakfast", "Gluten Free Waffles", "From today's lunch menu · GF Hot Breakfast", 795, [.halal]),
+            genItem("fr-i2-1", "fr-gf-hot-breakfast", "Red Potato Home Fries", "From today's lunch menu · GF Hot Breakfast", 795, [.halal]),
+            genItem("fr-i2-2", "fr-gf-hot-breakfast", "Scrambled Eggs", "From today's lunch menu · GF Hot Breakfast", 795, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "fr-soups", locationId: "d0000000-0000-4000-8000-000000000002", name: "Soups", sortOrder: 3, items: [
+            genItem("fr-i3-0", "fr-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("fr-i3-1", "fr-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
+        ]),
+        MenuCategory(id: "fr-grill-station", locationId: "d0000000-0000-4000-8000-000000000002", name: "Grill Station", sortOrder: 4, items: [
+            genItem("fr-i4-0", "fr-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("fr-i4-1", "fr-grill-station", "Grilled Cheese Sandwich", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
+            genItem("fr-i4-2", "fr-grill-station", "Halal SPARE Beef Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("fr-i4-3", "fr-grill-station", "Montreal Chicken Thigh", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("fr-i4-4", "fr-grill-station", "Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
+        ]),
+        MenuCategory(id: "fr-vegetarian-line", locationId: "d0000000-0000-4000-8000-000000000002", name: "Vegetarian Line", sortOrder: 5, items: [
+            genItem("fr-i5-0", "fr-vegetarian-line", "Brown Rice", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("fr-i5-1", "fr-vegetarian-line", "Chickpea Salad w/Roasted Garlic & Olives", "From today's lunch menu · Vegetarian Line", 875, []),
+            genItem("fr-i5-2", "fr-vegetarian-line", "Lemon Pepper Roasted Potatoes", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("fr-i5-3", "fr-vegetarian-line", "Plant Based Sloppy Joe", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("fr-i5-4", "fr-vegetarian-line", "Ratatouille w/Pulmuone Tofu", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("fr-i5-5", "fr-vegetarian-line", "Rstd Cauliflower w/Lemon & Cumin", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("fr-i5-6", "fr-vegetarian-line", "Wilted Kale & Potato Salad", "From today's lunch menu · Vegetarian Line", 875, []),
+        ]),
+        MenuCategory(id: "fr-pasta-bar", locationId: "d0000000-0000-4000-8000-000000000002", name: "Pasta Bar", sortOrder: 6, items: [
+            genItem("fr-i6-0", "fr-pasta-bar", "Marinara Sauce", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("fr-i6-1", "fr-pasta-bar", "Penne Pasta", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("fr-i6-2", "fr-pasta-bar", "STOUFFER'S Alfredo Sauce", "From today's lunch menu · Pasta Bar", 875, [.vegetarian]),
+            genItem("fr-i6-3", "fr-pasta-bar", "Tuscan Tomato Pesto Ravioli", "From today's lunch menu · Pasta Bar", 875, [.vegetarian]),
+            genItem("fr-i6-4", "fr-pasta-bar", "Whole Grain Spaghetti", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+        ]),
+        MenuCategory(id: "fr-deli-bar", locationId: "d0000000-0000-4000-8000-000000000002", name: "Deli Bar", sortOrder: 7, items: [
+            genItem("fr-i7-0", "fr-deli-bar", "Deli Beef", "From today's lunch menu · Deli Bar", 875, []),
+            genItem("fr-i7-1", "fr-deli-bar", "Deli Ham", "From today's lunch menu · Deli Bar", 875, []),
+            genItem("fr-i7-2", "fr-deli-bar", "Deli Salami", "From today's lunch menu · Deli Bar", 875, []),
+            genItem("fr-i7-3", "fr-deli-bar", "Homemade Spicy Hummus", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("fr-i7-4", "fr-deli-bar", "Provolone Cheese", "From today's lunch menu · Deli Bar", 875, [.halal, .vegetarian]),
+            genItem("fr-i7-5", "fr-deli-bar", "Tuna Salad", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("fr-i7-6", "fr-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, [.halal]),
+        ]),
+        MenuCategory(id: "fr-desserts", locationId: "d0000000-0000-4000-8000-000000000002", name: "Desserts", sortOrder: 8, items: [
+            genItem("fr-i8-0", "fr-desserts", "Blueberry French Toast Pudding", "From today's lunch menu · Desserts", 350, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "fr-stir-fry-station", locationId: "d0000000-0000-4000-8000-000000000002", name: "Stir Fry Station", sortOrder: 9, items: [
+            genItem("fr-i9-0", "fr-stir-fry-station", "Plant-Based Condiments Bar w/Almonds", "From today's lunch menu · Stir Fry Station", 875, []),
+        ]),
+        MenuCategory(id: "fr-pizza", locationId: "d0000000-0000-4000-8000-000000000002", name: "Pizza", sortOrder: 10, items: [
+            genItem("fr-i10-0", "fr-pizza", "Cheese Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
+            genItem("fr-i10-1", "fr-pizza", "Pepperoni Pizza", "From today's lunch menu · Pizza", 875, []),
+        ]),
+        MenuCategory(id: "fr-gluten-free", locationId: "d0000000-0000-4000-8000-000000000002", name: "Gluten Free", sortOrder: 11, items: [
+            genItem("fr-i11-0", "fr-gluten-free", "Deli Bar", "From today's lunch menu · Gluten Free", 875, []),
+        ]),
+        MenuCategory(id: "fr-express", locationId: "d0000000-0000-4000-8000-000000000002", name: "Express", sortOrder: 12, items: [
+            genItem("fr-i12-0", "fr-express", "Brown Rice", "From today's lunch menu · Express", 875, [.halal]),
+            genItem("fr-i12-1", "fr-express", "Chicken Katsu", "From today's lunch menu · Express", 875, []),
+            genItem("fr-i12-2", "fr-express", "Japanese Curry Noodles", "From today's lunch menu · Express", 875, [.halal]),
+            genItem("fr-i12-3", "fr-express", "Jasmine Rice", "From today's lunch menu · Express", 875, [.halal]),
+            genItem("fr-i12-4", "fr-express", "Miso Soup w/Pulmuone Tofu", "From today's lunch menu · Express", 875, []),
+        ]),
     ]
 
     // Berkshire — scraped Lunch menu from UMass Dining
     private static let berkshireMenu: [MenuCategory] = [
+        MenuCategory(id: "bk-breakfast-entrees", locationId: "d0000000-0000-4000-8000-000000000003", name: "Breakfast Entrees", sortOrder: 0, items: [
+            genItem("bk-i0-0", "bk-breakfast-entrees", "Hot Oatmeal", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("bk-i0-1", "bk-breakfast-entrees", "Omelet Station", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("bk-i0-2", "bk-breakfast-entrees", "PILLSBURY Cinnamon Roll", "From today's lunch menu · Breakfast Entrees", 795, []),
+            genItem("bk-i0-3", "bk-breakfast-entrees", "Red Potato Home Fries", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("bk-i0-4", "bk-breakfast-entrees", "Rstd Tomato, Bean & Mushroom Breakfast", "From today's lunch menu · Breakfast Entrees", 795, [.halal]),
+            genItem("bk-i0-5", "bk-breakfast-entrees", "Scrambled Eggs", "From today's lunch menu · Breakfast Entrees", 795, [.halal, .vegetarian]),
+            genItem("bk-i0-6", "bk-breakfast-entrees", "Sliced Kielbasa", "From today's lunch menu · Breakfast Entrees", 795, []),
+        ]),
+        MenuCategory(id: "bk-breakfast-pastries", locationId: "d0000000-0000-4000-8000-000000000003", name: "Breakfast Pastries", sortOrder: 1, items: [
+            genItem("bk-i1-0", "bk-breakfast-pastries", "Chocolate Chip Scones", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
+            genItem("bk-i1-1", "bk-breakfast-pastries", "Mini Cinnamon Bun", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "bk-soups", locationId: "d0000000-0000-4000-8000-000000000003", name: "Soups", sortOrder: 2, items: [
+            genItem("bk-i2-0", "bk-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("bk-i2-1", "bk-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
+        ]),
+        MenuCategory(id: "bk-grill-station", locationId: "d0000000-0000-4000-8000-000000000003", name: "Grill Station", sortOrder: 3, items: [
+            genItem("bk-i3-0", "bk-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("bk-i3-1", "bk-grill-station", "Grilled Chicken Thighs", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("bk-i3-2", "bk-grill-station", "Halal SPARE Beef Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("bk-i3-3", "bk-grill-station", "Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
+        ]),
+        MenuCategory(id: "bk-international", locationId: "d0000000-0000-4000-8000-000000000003", name: "International", sortOrder: 4, items: [
+            genItem("bk-i4-0", "bk-international", "Dim Sum", "From today's lunch menu · International", 875, []),
+            genItem("bk-i4-1", "bk-international", "Stir Fry Green Vegetables", "From today's lunch menu · International", 875, [.halal]),
+            genItem("bk-i4-2", "bk-international", "Vegetable Lo Mein", "From today's lunch menu · International", 875, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "bk-pasta-bar", locationId: "d0000000-0000-4000-8000-000000000003", name: "Pasta Bar", sortOrder: 5, items: [
+            genItem("bk-i5-0", "bk-pasta-bar", "Marinara Sauce", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("bk-i5-1", "bk-pasta-bar", "Meat Lasagna", "From today's lunch menu · Pasta Bar", 875, []),
+            genItem("bk-i5-2", "bk-pasta-bar", "Penne Pasta", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("bk-i5-3", "bk-pasta-bar", "Tomato Cream Basil Sauce", "From today's lunch menu · Pasta Bar", 875, [.halal, .vegetarian]),
+            genItem("bk-i5-4", "bk-pasta-bar", "Whole Grain Spaghetti", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+        ]),
+        MenuCategory(id: "bk-deli-bar", locationId: "d0000000-0000-4000-8000-000000000003", name: "Deli Bar", sortOrder: 6, items: [
+            genItem("bk-i6-0", "bk-deli-bar", "Deli Beef", "From today's lunch menu · Deli Bar", 875, []),
+            genItem("bk-i6-1", "bk-deli-bar", "Homemade Mid Eastern Hummus", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("bk-i6-2", "bk-deli-bar", "Homemade Spicy Hummus", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("bk-i6-3", "bk-deli-bar", "Provolone Cheese", "From today's lunch menu · Deli Bar", 875, [.halal, .vegetarian]),
+            genItem("bk-i6-4", "bk-deli-bar", "Tuna Salad", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("bk-i6-5", "bk-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, [.halal]),
+        ]),
+        MenuCategory(id: "bk-desserts", locationId: "d0000000-0000-4000-8000-000000000003", name: "Desserts", sortOrder: 7, items: [
+            genItem("bk-i7-0", "bk-desserts", "Blueberry French Toast Pudding", "From today's lunch menu · Desserts", 350, [.halal, .vegetarian]),
+        ]),
+        MenuCategory(id: "bk-noodle-bowl", locationId: "d0000000-0000-4000-8000-000000000003", name: "Noodle Bowl", sortOrder: 8, items: [
+            genItem("bk-i8-0", "bk-noodle-bowl", "Chicken Pho Broth (Fish)", "From today's lunch menu · Noodle Bowl", 995, []),
+            genItem("bk-i8-1", "bk-noodle-bowl", "Chicken for Pho", "From today's lunch menu · Noodle Bowl", 995, [.halal]),
+            genItem("bk-i8-2", "bk-noodle-bowl", "Green Curry Pho Broth (Anchovies)", "From today's lunch menu · Noodle Bowl", 995, [.halal]),
+            genItem("bk-i8-3", "bk-noodle-bowl", "Pho Noodles", "From today's lunch menu · Noodle Bowl", 995, [.halal]),
+            genItem("bk-i8-4", "bk-noodle-bowl", "Pho Toppings", "From today's lunch menu · Noodle Bowl", 995, [.halal]),
+            genItem("bk-i8-5", "bk-noodle-bowl", "Vegetarian Pho Base", "From today's lunch menu · Noodle Bowl", 995, [.halal]),
+        ]),
+        MenuCategory(id: "bk-pizza", locationId: "d0000000-0000-4000-8000-000000000003", name: "Pizza", sortOrder: 9, items: [
+            genItem("bk-i9-0", "bk-pizza", "Cheese Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
+            genItem("bk-i9-1", "bk-pizza", "Pepperoni Pizza", "From today's lunch menu · Pizza", 875, []),
+        ]),
+        MenuCategory(id: "bk-display-station", locationId: "d0000000-0000-4000-8000-000000000003", name: "Display Station", sortOrder: 10, items: [
+            genItem("bk-i10-0", "bk-display-station", "Avocado Toast Bar (Bacon)", "From today's lunch menu · Display Station", 875, []),
+            genItem("bk-i10-1", "bk-display-station", "Cobb Salad w/Bacon & Chicken", "From today's lunch menu · Display Station", 875, []),
+            genItem("bk-i10-2", "bk-display-station", "Fried Eggs", "From today's lunch menu · Display Station", 875, [.halal, .vegetarian]),
+            genItem("bk-i10-3", "bk-display-station", "Red Potato Home Fries", "From today's lunch menu · Display Station", 875, [.halal]),
+            genItem("bk-i10-4", "bk-display-station", "Roasted Tomatoes", "From today's lunch menu · Display Station", 875, [.halal]),
+        ]),
     ]
 
     // Hampshire — scraped Lunch menu from UMass Dining
@@ -178,8 +321,8 @@ enum GeneratedUMassCatalog {
             genItem("hm-i1-1", "hm-breakfast-pastries", "Mini Cinnamon Bun", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 2, items: [
-            genItem("hm-i2-0", "hm-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
-            genItem("hm-i2-1", "hm-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("hm-i2-0", "hm-soups", "Broccoli Cheddar", "From today's lunch menu · Soups", 450, []),
+            genItem("hm-i2-1", "hm-soups", "Chicken Wild Rice Soup", "From today's lunch menu · Soups", 450, []),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-grill-station", "Balsamic Glazed Peppers & Onions", "From today's lunch menu · Grill Station", 950, [.halal, .vegetarian]),
@@ -191,54 +334,56 @@ enum GeneratedUMassCatalog {
             genItem("hm-i3-6", "hm-grill-station", "Roasted Butternut Squash w/Spices", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("hm-i3-7", "hm-grill-station", "Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
         ]),
-        MenuCategory(id: "hm-vegetarian-line", locationId: "d0000000-0000-4000-8000-000000000004", name: "Vegetarian Line", sortOrder: 4, items: [
-            genItem("hm-i4-0", "hm-vegetarian-line", "Jasmine Rice", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
-            genItem("hm-i4-1", "hm-vegetarian-line", "Plant Based Sesame Orange Chic'n", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
-            genItem("hm-i4-2", "hm-vegetarian-line", "Scallion Ginger Tofu", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
-            genItem("hm-i4-3", "hm-vegetarian-line", "Szechuan Broccoli", "From today's lunch menu · Vegetarian Line", 875, []),
+        MenuCategory(id: "hm-international", locationId: "d0000000-0000-4000-8000-000000000004", name: "International", sortOrder: 4, items: [
+            genItem("hm-i4-0", "hm-international", "Mei Fun Noodles", "From today's lunch menu · International", 875, [.halal, .vegetarian]),
         ]),
-        MenuCategory(id: "hm-pasta-bar", locationId: "d0000000-0000-4000-8000-000000000004", name: "Pasta Bar", sortOrder: 5, items: [
-            genItem("hm-i5-0", "hm-pasta-bar", "Apple Walnut Salad w/Cranberry Vinaigrette", "From today's lunch menu · Pasta Bar", 875, [.halal]),
-            genItem("hm-i5-1", "hm-pasta-bar", "Chickpea Salad w/Tomatoes & Feta", "From today's lunch menu · Pasta Bar", 875, [.halal, .vegetarian]),
-            genItem("hm-i5-2", "hm-pasta-bar", "Manicotti", "From today's lunch menu · Pasta Bar", 875, []),
-            genItem("hm-i5-3", "hm-pasta-bar", "Marinara Sauce", "From today's lunch menu · Pasta Bar", 875, [.halal]),
-            genItem("hm-i5-4", "hm-pasta-bar", "Penne Pasta", "From today's lunch menu · Pasta Bar", 875, [.halal]),
-            genItem("hm-i5-5", "hm-pasta-bar", "STOUFFER'S Alfredo Sauce", "From today's lunch menu · Pasta Bar", 875, [.vegetarian]),
-            genItem("hm-i5-6", "hm-pasta-bar", "Spicy Lemon Parmesan Broccoli", "From today's lunch menu · Pasta Bar", 875, [.halal, .vegetarian]),
-            genItem("hm-i5-7", "hm-pasta-bar", "Whole Grain Spaghetti", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+        MenuCategory(id: "hm-vegetarian-line", locationId: "d0000000-0000-4000-8000-000000000004", name: "Vegetarian Line", sortOrder: 5, items: [
+            genItem("hm-i5-0", "hm-vegetarian-line", "Jasmine Rice", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("hm-i5-1", "hm-vegetarian-line", "Plant Based Sesame Orange Chic'n", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("hm-i5-2", "hm-vegetarian-line", "Scallion Ginger Tofu", "From today's lunch menu · Vegetarian Line", 875, [.halal]),
+            genItem("hm-i5-3", "hm-vegetarian-line", "Szechuan Broccoli", "From today's lunch menu · Vegetarian Line", 875, []),
         ]),
-        MenuCategory(id: "hm-desserts", locationId: "d0000000-0000-4000-8000-000000000004", name: "Desserts", sortOrder: 6, items: [
-            genItem("hm-i6-0", "hm-desserts", "Blueberry French Toast Pudding", "From today's lunch menu · Desserts", 350, [.halal, .vegetarian]),
+        MenuCategory(id: "hm-pasta-bar", locationId: "d0000000-0000-4000-8000-000000000004", name: "Pasta Bar", sortOrder: 6, items: [
+            genItem("hm-i6-0", "hm-pasta-bar", "Apple Walnut Salad w/Cranberry Vinaigrette", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("hm-i6-1", "hm-pasta-bar", "Chickpea Salad w/Tomatoes & Feta", "From today's lunch menu · Pasta Bar", 875, [.halal, .vegetarian]),
+            genItem("hm-i6-2", "hm-pasta-bar", "Manicotti", "From today's lunch menu · Pasta Bar", 875, []),
+            genItem("hm-i6-3", "hm-pasta-bar", "Marinara Sauce", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("hm-i6-4", "hm-pasta-bar", "Penne Pasta", "From today's lunch menu · Pasta Bar", 875, [.halal]),
+            genItem("hm-i6-5", "hm-pasta-bar", "STOUFFER'S Alfredo Sauce", "From today's lunch menu · Pasta Bar", 875, [.vegetarian]),
+            genItem("hm-i6-6", "hm-pasta-bar", "Spicy Lemon Parmesan Broccoli", "From today's lunch menu · Pasta Bar", 875, [.halal, .vegetarian]),
+            genItem("hm-i6-7", "hm-pasta-bar", "Whole Grain Spaghetti", "From today's lunch menu · Pasta Bar", 875, [.halal]),
         ]),
-        MenuCategory(id: "hm-noodle-bowl", locationId: "d0000000-0000-4000-8000-000000000004", name: "Noodle Bowl", sortOrder: 7, items: [
-            genItem("hm-i7-0", "hm-noodle-bowl", "Chicken Congee", "From today's lunch menu · Noodle Bowl", 995, []),
+        MenuCategory(id: "hm-desserts", locationId: "d0000000-0000-4000-8000-000000000004", name: "Desserts", sortOrder: 7, items: [
+            genItem("hm-i7-0", "hm-desserts", "Blueberry French Toast Pudding", "From today's lunch menu · Desserts", 350, [.halal, .vegetarian]),
         ]),
-        MenuCategory(id: "hm-pizza", locationId: "d0000000-0000-4000-8000-000000000004", name: "Pizza", sortOrder: 8, items: [
-            genItem("hm-i8-0", "hm-pizza", "Cheese Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
-            genItem("hm-i8-1", "hm-pizza", "Pepperoni Pizza", "From today's lunch menu · Pizza", 875, []),
-            genItem("hm-i8-2", "hm-pizza", "Vegetable Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
+        MenuCategory(id: "hm-noodle-bowl", locationId: "d0000000-0000-4000-8000-000000000004", name: "Noodle Bowl", sortOrder: 8, items: [
+            genItem("hm-i8-0", "hm-noodle-bowl", "Chicken Congee", "From today's lunch menu · Noodle Bowl", 995, []),
         ]),
-        MenuCategory(id: "hm-sushi", locationId: "d0000000-0000-4000-8000-000000000004", name: "Sushi", sortOrder: 9, items: [
-            genItem("hm-i9-0", "hm-sushi", "California Roll", "From today's lunch menu · Sushi", 1095, []),
-            genItem("hm-i9-1", "hm-sushi", "Teriyaki Chicken Roll", "From today's lunch menu · Sushi", 1095, []),
-            genItem("hm-i9-2", "hm-sushi", "Teriyaki Pulmuone Tofu Roll", "From today's lunch menu · Sushi", 1095, []),
-            genItem("hm-i9-3", "hm-sushi", "Vegetable Sushi Roll", "From today's lunch menu · Sushi", 1095, [.halal]),
+        MenuCategory(id: "hm-pizza", locationId: "d0000000-0000-4000-8000-000000000004", name: "Pizza", sortOrder: 9, items: [
+            genItem("hm-i9-0", "hm-pizza", "Cheese Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
+            genItem("hm-i9-1", "hm-pizza", "Pepperoni Pizza", "From today's lunch menu · Pizza", 875, []),
+            genItem("hm-i9-2", "hm-pizza", "Vegetable Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
         ]),
-        MenuCategory(id: "hm-gluten-free", locationId: "d0000000-0000-4000-8000-000000000004", name: "Gluten Free", sortOrder: 10, items: [
-            genItem("hm-i10-0", "hm-gluten-free", "Deli Bar", "From today's lunch menu · Gluten Free", 875, []),
+        MenuCategory(id: "hm-sushi", locationId: "d0000000-0000-4000-8000-000000000004", name: "Sushi", sortOrder: 10, items: [
+            genItem("hm-i10-0", "hm-sushi", "California Roll", "From today's lunch menu · Sushi", 1095, []),
+            genItem("hm-i10-1", "hm-sushi", "Teriyaki Chicken Roll", "From today's lunch menu · Sushi", 1095, []),
+            genItem("hm-i10-2", "hm-sushi", "Teriyaki Pulmuone Tofu Roll", "From today's lunch menu · Sushi", 1095, []),
+            genItem("hm-i10-3", "hm-sushi", "Vegetable Sushi Roll", "From today's lunch menu · Sushi", 1095, [.halal]),
         ]),
-        MenuCategory(id: "hm-latino-frk-hmp", locationId: "d0000000-0000-4000-8000-000000000004", name: "Latino FRK HMP", sortOrder: 11, items: [
-            genItem("hm-i11-0", "hm-latino-frk-hmp", "Chicken Tinga", "From today's lunch menu · Latino FRK HMP", 875, []),
-            genItem("hm-i11-1", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
-            genItem("hm-i11-2", "hm-latino-frk-hmp", "Mexican Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-3", "hm-latino-frk-hmp", "Refried Black Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-4", "hm-latino-frk-hmp", "Roasted Butternut Squash w/Chipotle Aioli", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-5", "hm-latino-frk-hmp", "Tostadas Tinga de Pollo", "From today's lunch menu · Latino FRK HMP", 875, []),
+        MenuCategory(id: "hm-gluten-free", locationId: "d0000000-0000-4000-8000-000000000004", name: "Gluten Free", sortOrder: 11, items: [
+            genItem("hm-i11-0", "hm-gluten-free", "Deli Bar", "From today's lunch menu · Gluten Free", 875, []),
         ]),
-        MenuCategory(id: "hm-street-food", locationId: "d0000000-0000-4000-8000-000000000004", name: "Street Food", sortOrder: 12, items: [
-            genItem("hm-i12-0", "hm-street-food", "Dim Sum", "From today's lunch menu · Street Food", 995, []),
-            genItem("hm-i12-1", "hm-street-food", "Stir Fried Vegetables w/Sesame", "From today's lunch menu · Street Food", 995, [.halal]),
-            genItem("hm-i12-2", "hm-street-food", "Vegetable Lo Mein", "From today's lunch menu · Street Food", 995, [.halal, .vegetarian]),
+        MenuCategory(id: "hm-latino-frk-hmp", locationId: "d0000000-0000-4000-8000-000000000004", name: "Latino FRK HMP", sortOrder: 12, items: [
+            genItem("hm-i12-0", "hm-latino-frk-hmp", "Buttered Corn and Red Peppers", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
+            genItem("hm-i12-1", "hm-latino-frk-hmp", "Chicken Tinga", "From today's lunch menu · Latino FRK HMP", 875, []),
+            genItem("hm-i12-2", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
+            genItem("hm-i12-3", "hm-latino-frk-hmp", "Mexican Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i12-4", "hm-latino-frk-hmp", "Refried Black Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i12-5", "hm-latino-frk-hmp", "Tostadas Tinga de Pollo", "From today's lunch menu · Latino FRK HMP", 875, []),
+        ]),
+        MenuCategory(id: "hm-street-food", locationId: "d0000000-0000-4000-8000-000000000004", name: "Street Food", sortOrder: 13, items: [
+            genItem("hm-i13-0", "hm-street-food", "Dim Sum", "From today's lunch menu · Street Food", 995, []),
+            genItem("hm-i13-1", "hm-street-food", "Stir Fried Vegetables w/Sesame", "From today's lunch menu · Street Food", 995, [.halal]),
         ]),
     ]
 
