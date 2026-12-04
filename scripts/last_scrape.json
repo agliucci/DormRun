@@ -3,7 +3,7 @@
   "menus": {
     "worcester": {
       "meal": "Lunch",
-      "stations": 10,
+      "stations": 11,
       "items": 56
     },
     "franklin": {
