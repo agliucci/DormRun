@@ -73,7 +73,6 @@ enum GeneratedUMassCatalog {
     private static let worcesterMenu: [MenuCategory] = [
         MenuCategory(id: "wc-soups", locationId: "d0000000-0000-4000-8000-000000000001", name: "Soups", sortOrder: 0, items: [
             genItem("wc-i0-0", "wc-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
-            genItem("wc-i0-1", "wc-soups", "Tomato Basil Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "wc-grill-station", locationId: "d0000000-0000-4000-8000-000000000001", name: "Grill Station", sortOrder: 1, items: [
             genItem("wc-i1-0", "wc-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
@@ -113,10 +112,10 @@ enum GeneratedUMassCatalog {
             genItem("wc-i6-6", "wc-tandoor", "Vegetable Korma Rasoi", "From today's lunch menu · Tandoor", 995, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "wc-mediterranean", locationId: "d0000000-0000-4000-8000-000000000001", name: "Mediterranean", sortOrder: 7, items: [
-            genItem("wc-i7-0", "wc-mediterranean", "Eggplant Rollatini", "From today's lunch menu · Mediterranean", 995, [.halal, .vegetarian]),
+            genItem("wc-i7-0", "wc-mediterranean", "Carved Local Roast Turkey", "From today's lunch menu · Mediterranean", 995, []),
             genItem("wc-i7-1", "wc-mediterranean", "Fettuccini Pasta", "From today's lunch menu · Mediterranean", 995, [.halal]),
             genItem("wc-i7-2", "wc-mediterranean", "Fresh Grated Parmesan Cheese", "From today's lunch menu · Mediterranean", 995, [.halal, .vegetarian]),
-            genItem("wc-i7-3", "wc-mediterranean", "Manicotti", "From today's lunch menu · Mediterranean", 995, []),
+            genItem("wc-i7-3", "wc-mediterranean", "Herb Dressing", "From today's lunch menu · Mediterranean", 995, [.halal, .vegetarian]),
             genItem("wc-i7-4", "wc-mediterranean", "Marinara Sauce", "From today's lunch menu · Mediterranean", 995, [.halal]),
             genItem("wc-i7-5", "wc-mediterranean", "Meatball Sauce", "From today's lunch menu · Mediterranean", 995, []),
             genItem("wc-i7-6", "wc-mediterranean", "Whole Grain Penne", "From today's lunch menu · Mediterranean", 995, [.halal, .vegetarian]),
@@ -282,9 +281,6 @@ enum GeneratedUMassCatalog {
             genItem("bk-i9-0", "bk-pizza", "Cheese Pizza", "From today's lunch menu · Pizza", 875, [.halal, .vegetarian]),
             genItem("bk-i9-1", "bk-pizza", "Pepperoni Pizza", "From today's lunch menu · Pizza", 875, []),
         ]),
-        MenuCategory(id: "bk-display-station", locationId: "d0000000-0000-4000-8000-000000000003", name: "Display Station", sortOrder: 10, items: [
-            genItem("bk-i10-0", "bk-display-station", "Pancake Bar (Peanuts, Almonds, Walnuts)", "From today's lunch menu · Display Station", 875, [.vegetarian]),
-        ]),
     ]
 
     // Hampshire — scraped Lunch menu from UMass Dining
@@ -303,8 +299,8 @@ enum GeneratedUMassCatalog {
             genItem("hm-i1-0", "hm-breakfast-pastries", "Blueberry Blizzard Coffeecake (Pecans, Walnuts)", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 2, items: [
-            genItem("hm-i2-0", "hm-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
-            genItem("hm-i2-1", "hm-soups", "Tomato Basil Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("hm-i2-0", "hm-soups", "Minestrone", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("hm-i2-1", "hm-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
