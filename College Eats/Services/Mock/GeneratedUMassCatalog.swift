@@ -315,8 +315,8 @@ enum GeneratedUMassCatalog {
             genItem("hm-i1-1", "hm-breakfast-pastries", "Spinach Feta Pastry", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 2, items: [
-            genItem("hm-i2-0", "hm-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
-            genItem("hm-i2-1", "hm-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("hm-i2-0", "hm-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
+            genItem("hm-i2-1", "hm-soups", "Spicy Lentil Veggie Soup", "From today's lunch menu · Soups", 450, [.halal]),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-grill-station", "Balsamic Glazed Peppers & Onions", "From today's lunch menu · Grill Station", 950, [.halal, .vegetarian]),
