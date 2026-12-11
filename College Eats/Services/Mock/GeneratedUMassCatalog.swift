@@ -72,14 +72,14 @@ enum GeneratedUMassCatalog {
     // Worcester — scraped Lunch menu from UMass Dining
     private static let worcesterMenu: [MenuCategory] = [
         MenuCategory(id: "wc-soups", locationId: "d0000000-0000-4000-8000-000000000001", name: "Soups", sortOrder: 0, items: [
-            genItem("wc-i0-0", "wc-soups", "Homemade Clam Chowder", "From today's lunch menu · Soups", 450, [.halal]),
-            genItem("wc-i0-1", "wc-soups", "Spicy Lentil Veggie Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("wc-i0-0", "wc-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
+            genItem("wc-i0-1", "wc-soups", "Winter Roots Vegetables Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "wc-grill-station", locationId: "d0000000-0000-4000-8000-000000000001", name: "Grill Station", sortOrder: 1, items: [
             genItem("wc-i1-0", "wc-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-1", "wc-grill-station", "Halal Burger Patty", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-2", "wc-grill-station", "Hand Cut Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
-            genItem("wc-i1-3", "wc-grill-station", "Herb Roasted Mushrooms", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("wc-i1-3", "wc-grill-station", "Sauteed Onions & Peppers", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-4", "wc-grill-station", "Savory Baked Chicken Thigh", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-5", "wc-grill-station", "Steamed Broccoli", "From today's lunch menu · Grill Station", 950, [.halal]),
         ]),
@@ -301,13 +301,14 @@ enum GeneratedUMassCatalog {
     private static let hampshireMenu: [MenuCategory] = [
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 0, items: [
             genItem("hm-i0-0", "hm-soups", "Homemade Clam Chowder w/Bacon", "From today's lunch menu · Soups", 450, []),
-            genItem("hm-i0-1", "hm-soups", "Spicy Lentil Veggie Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("hm-i0-1", "hm-soups", "Roasted Red Pepper & Smoked Gouda Bisque", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-entrees", locationId: "d0000000-0000-4000-8000-000000000004", name: "Entrees", sortOrder: 1, items: [
             genItem("hm-i1-0", "hm-entrees", "Caprese Stuffed Mushrooms", "From today's lunch menu · Entrees", 875, [.vegetarian]),
             genItem("hm-i1-1", "hm-entrees", "Rice Pilaf", "From today's lunch menu · Entrees", 875, [.halal]),
-            genItem("hm-i1-2", "hm-entrees", "Roasted Haddock w/Lemon Garlic Butter", "From today's lunch menu · Entrees", 875, [.halal]),
-            genItem("hm-i1-3", "hm-entrees", "SPARE Shephard's Pie (Beef)", "From today's lunch menu · Entrees", 875, []),
+            genItem("hm-i1-2", "hm-entrees", "Roasted Cauliflower w/Garlic", "From today's lunch menu · Entrees", 875, [.halal]),
+            genItem("hm-i1-3", "hm-entrees", "Roasted Haddock w/Lemon Garlic Butter", "From today's lunch menu · Entrees", 875, [.halal]),
+            genItem("hm-i1-4", "hm-entrees", "SPARE Shephard's Pie (Beef)", "From today's lunch menu · Entrees", 875, []),
         ]),
         MenuCategory(id: "hm-vegetables", locationId: "d0000000-0000-4000-8000-000000000004", name: "Vegetables", sortOrder: 2, items: [
             genItem("hm-i2-0", "hm-vegetables", "Braised Collards in Tomato Onion Gravy", "From today's lunch menu · Vegetables", 875, [.halal]),
@@ -368,12 +369,12 @@ enum GeneratedUMassCatalog {
             genItem("hm-i10-3", "hm-gluten-free", "Steamed Broccoli", "From today's lunch menu · Gluten Free", 875, [.halal]),
         ]),
         MenuCategory(id: "hm-latino-frk-hmp", locationId: "d0000000-0000-4000-8000-000000000004", name: "Latino FRK HMP", sortOrder: 11, items: [
-            genItem("hm-i11-0", "hm-latino-frk-hmp", "Green Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-1", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
-            genItem("hm-i11-2", "hm-latino-frk-hmp", "Peruvian Roast Chicken w/Aji Verde", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-3", "hm-latino-frk-hmp", "Pickled Red Onions", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-4", "hm-latino-frk-hmp", "Pinto Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-5", "hm-latino-frk-hmp", "Plantain Tostones", "From today's lunch menu · Latino FRK HMP", 875, [.vegetarian]),
+            genItem("hm-i11-0", "hm-latino-frk-hmp", "Fried Yuca Fries", "From today's lunch menu · Latino FRK HMP", 875, [.vegetarian]),
+            genItem("hm-i11-1", "hm-latino-frk-hmp", "Green Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i11-2", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
+            genItem("hm-i11-3", "hm-latino-frk-hmp", "Peruvian Roast Chicken w/Aji Verde", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i11-4", "hm-latino-frk-hmp", "Pickled Red Onions", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i11-5", "hm-latino-frk-hmp", "Pinto Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
         ]),
         MenuCategory(id: "hm-street-food", locationId: "d0000000-0000-4000-8000-000000000004", name: "Street Food", sortOrder: 12, items: [
             genItem("hm-i12-0", "hm-street-food", "Pork Ribs w/Black Bean Sauce", "From today's lunch menu · Street Food", 995, []),
