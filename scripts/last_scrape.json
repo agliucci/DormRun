@@ -9,17 +9,17 @@
     "franklin": {
       "meal": "Lunch",
       "stations": 14,
-      "items": 50
+      "items": 51
     },
     "berkshire": {
       "meal": "Lunch",
       "stations": 12,
-      "items": 40
+      "items": 37
     },
     "hampshire": {
       "meal": "Lunch",
-      "stations": 14,
-      "items": 61
+      "stations": 13,
+      "items": 57
     }
   }
 }
