@@ -309,8 +309,8 @@ enum GeneratedUMassCatalog {
     // Hampshire — scraped Lunch menu from UMass Dining
     private static let hampshireMenu: [MenuCategory] = [
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 0, items: [
-            genItem("hm-i0-0", "hm-soups", "Chana Masala Cauliflower Soup", "From today's lunch menu · Soups", 450, [.halal]),
-            genItem("hm-i0-1", "hm-soups", "Santa Fe Tortilla Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("hm-i0-0", "hm-soups", "Minestrone", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("hm-i0-1", "hm-soups", "Roasted Red Pepper & Smoked Gouda Bisque", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-entrees", locationId: "d0000000-0000-4000-8000-000000000004", name: "Entrees", sortOrder: 1, items: [
             genItem("hm-i1-0", "hm-entrees", "Eggplant Parm Stuffed Mushroom", "From today's lunch menu · Entrees", 875, [.halal, .vegetarian]),
