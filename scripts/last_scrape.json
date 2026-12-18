@@ -14,12 +14,12 @@
     "berkshire": {
       "meal": "Lunch",
       "stations": 12,
-      "items": 37
+      "items": 36
     },
     "hampshire": {
       "meal": "Lunch",
       "stations": 14,
-      "items": 52
+      "items": 53
     }
   }
 }
