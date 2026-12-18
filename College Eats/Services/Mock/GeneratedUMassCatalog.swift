@@ -196,7 +196,7 @@ enum GeneratedUMassCatalog {
             genItem("fr-i7-2", "fr-deli-bar", "Homemade Spicy Hummus", "From today's lunch menu · Deli Bar", 875, [.halal]),
             genItem("fr-i7-3", "fr-deli-bar", "Provolone Cheese", "From today's lunch menu · Deli Bar", 875, [.halal, .vegetarian]),
             genItem("fr-i7-4", "fr-deli-bar", "Tuna Salad", "From today's lunch menu · Deli Bar", 875, [.halal]),
-            genItem("fr-i7-5", "fr-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("fr-i7-5", "fr-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, []),
         ]),
         MenuCategory(id: "fr-desserts", locationId: "d0000000-0000-4000-8000-000000000002", name: "Desserts", sortOrder: 8, items: [
             genItem("fr-i8-0", "fr-desserts", "Chocolate Drop Cookies", "From today's lunch menu · Desserts", 350, [.vegetarian]),
@@ -275,7 +275,7 @@ enum GeneratedUMassCatalog {
             genItem("bk-i7-3", "bk-deli-bar", "Homemade Mid Eastern Hummus", "From today's lunch menu · Deli Bar", 875, [.halal]),
             genItem("bk-i7-4", "bk-deli-bar", "Provolone Cheese", "From today's lunch menu · Deli Bar", 875, [.halal, .vegetarian]),
             genItem("bk-i7-5", "bk-deli-bar", "Tuna Salad", "From today's lunch menu · Deli Bar", 875, [.halal]),
-            genItem("bk-i7-6", "bk-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, [.halal]),
+            genItem("bk-i7-6", "bk-deli-bar", "Turkey Breast", "From today's lunch menu · Deli Bar", 875, []),
         ]),
         MenuCategory(id: "bk-desserts", locationId: "d0000000-0000-4000-8000-000000000003", name: "Desserts", sortOrder: 8, items: [
             genItem("bk-i8-0", "bk-desserts", "Chocolate Drop Cookies", "From today's lunch menu · Desserts", 350, [.vegetarian]),
