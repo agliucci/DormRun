@@ -97,13 +97,13 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "wc-street-food", locationId: "d0000000-0000-4000-8000-000000000001", name: "Street Food", sortOrder: 5, items: [
             genItem("wc-i5-0", "wc-street-food", "Chicken & Vegetable Stir Fry", "From today's lunch menu · Street Food", 995, []),
-            genItem("wc-i5-1", "wc-street-food", "Egg & Tomato Stir Fry", "From today's lunch menu · Street Food", 995, [.vegetarian]),
+            genItem("wc-i5-1", "wc-street-food", "Pulmuone Tofu & Vegetable Stir Fry", "From today's lunch menu · Street Food", 995, [.halal]),
             genItem("wc-i5-2", "wc-street-food", "Stir Fry Green Vegetables", "From today's lunch menu · Street Food", 995, [.halal]),
             genItem("wc-i5-3", "wc-street-food", "Vegetable Fried Rice (Egg)", "From today's lunch menu · Street Food", 995, [.halal, .vegetarian]),
             genItem("wc-i5-4", "wc-street-food", "Vegetable Spring Rolls", "From today's lunch menu · Street Food", 995, [.vegetarian]),
         ]),
         MenuCategory(id: "wc-tandoor", locationId: "d0000000-0000-4000-8000-000000000001", name: "Tandoor", sortOrder: 6, items: [
-            genItem("wc-i6-0", "wc-tandoor", "Cauliflower & Potato Curry", "From today's lunch menu · Tandoor", 995, [.halal]),
+            genItem("wc-i6-0", "wc-tandoor", "Chana Masala Rasoi", "From today's lunch menu · Tandoor", 995, [.halal, .vegetarian]),
             genItem("wc-i6-1", "wc-tandoor", "Cumin Basmati Rice", "From today's lunch menu · Tandoor", 995, [.halal]),
             genItem("wc-i6-2", "wc-tandoor", "Kachumber Salad", "From today's lunch menu · Tandoor", 995, [.halal]),
             genItem("wc-i6-3", "wc-tandoor", "Naan", "From today's lunch menu · Tandoor", 995, [.halal, .vegetarian]),
@@ -307,8 +307,8 @@ enum GeneratedUMassCatalog {
             genItem("hm-i1-1", "hm-breakfast-pastries", "Cinnamon Walnut Coffeecake (Pecans)", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 2, items: [
-            genItem("hm-i2-0", "hm-soups", "Roasted Chicken Noodle Soup w/Herbs", "From today's lunch menu · Soups", 450, []),
-            genItem("hm-i2-1", "hm-soups", "Tomato Basil Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("hm-i2-0", "hm-soups", "Mexican Style Meatball Soup (Pork)", "From today's lunch menu · Soups", 450, []),
+            genItem("hm-i2-1", "hm-soups", "Minestrone", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-grill-station", "Black Bean Burger", "From today's lunch menu · Grill Station", 950, [.halal]),
