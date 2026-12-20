@@ -321,8 +321,8 @@ enum GeneratedUMassCatalog {
             genItem("hm-i1-1", "hm-breakfast-pastries", "Mini Cinnamon Bun", "From today's lunch menu · Breakfast Pastries", 350, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "hm-soups", locationId: "d0000000-0000-4000-8000-000000000004", name: "Soups", sortOrder: 2, items: [
-            genItem("hm-i2-0", "hm-soups", "Butternut Ginger Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
-            genItem("hm-i2-1", "hm-soups", "Native Three Sisters Soup", "From today's lunch menu · Soups", 450, [.halal]),
+            genItem("hm-i2-0", "hm-soups", "Roasted Red Pepper & Smoked Gouda Bisque", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
+            genItem("hm-i2-1", "hm-soups", "Santa Fe Tortilla Soup", "From today's lunch menu · Soups", 450, [.halal]),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-grill-station", "Balsamic Glazed Peppers & Onions", "From today's lunch menu · Grill Station", 950, [.halal, .vegetarian]),
@@ -372,16 +372,16 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "hm-latino-frk-hmp", locationId: "d0000000-0000-4000-8000-000000000004", name: "Latino FRK HMP", sortOrder: 11, items: [
             genItem("hm-i11-0", "hm-latino-frk-hmp", "Chicken Tinga", "From today's lunch menu · Latino FRK HMP", 875, []),
-            genItem("hm-i11-1", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
-            genItem("hm-i11-2", "hm-latino-frk-hmp", "Mexican Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-3", "hm-latino-frk-hmp", "Refried Black Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
-            genItem("hm-i11-4", "hm-latino-frk-hmp", "Roasted Butternut Squash w/Chipotle Aioli", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i11-1", "hm-latino-frk-hmp", "Corn w/Cream", "From today's lunch menu · Latino FRK HMP", 875, [.vegetarian]),
+            genItem("hm-i11-2", "hm-latino-frk-hmp", "Latin Toppings", "From today's lunch menu · Latino FRK HMP", 875, [.halal, .vegetarian]),
+            genItem("hm-i11-3", "hm-latino-frk-hmp", "Mexican Rice", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
+            genItem("hm-i11-4", "hm-latino-frk-hmp", "Refried Black Beans", "From today's lunch menu · Latino FRK HMP", 875, [.halal]),
             genItem("hm-i11-5", "hm-latino-frk-hmp", "Tostadas Tinga de Pollo", "From today's lunch menu · Latino FRK HMP", 875, []),
         ]),
         MenuCategory(id: "hm-street-food", locationId: "d0000000-0000-4000-8000-000000000004", name: "Street Food", sortOrder: 12, items: [
             genItem("hm-i12-0", "hm-street-food", "Dim Sum", "From today's lunch menu · Street Food", 995, []),
             genItem("hm-i12-1", "hm-street-food", "Stir Fried Vegetables w/Sesame", "From today's lunch menu · Street Food", 995, [.halal]),
-            genItem("hm-i12-2", "hm-street-food", "Vegetable Lo Mein", "From today's lunch menu · Street Food", 995, [.halal, .vegetarian]),
+            genItem("hm-i12-2", "hm-street-food", "Vegetable Ho Fun Noodles", "From today's lunch menu · Street Food", 995, [.halal]),
         ]),
     ]
 
