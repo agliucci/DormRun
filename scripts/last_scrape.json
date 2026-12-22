@@ -4,22 +4,22 @@
     "worcester": {
       "meal": "Lunch",
       "stations": 10,
-      "items": 59
+      "items": 57
     },
     "franklin": {
       "meal": "Lunch",
       "stations": 14,
-      "items": 52
+      "items": 55
     },
     "berkshire": {
       "meal": "Lunch",
       "stations": 12,
-      "items": 40
+      "items": 42
     },
     "hampshire": {
       "meal": "Lunch",
       "stations": 14,
-      "items": 55
+      "items": 64
     }
   }
 }
