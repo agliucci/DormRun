@@ -80,8 +80,9 @@ enum GeneratedUMassCatalog {
             genItem("wc-i1-1", "wc-grill-station", "Halal Burger Patty", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-2", "wc-grill-station", "Hand Cut Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
             genItem("wc-i1-3", "wc-grill-station", "Jerk Chicken Thigh", "From today's lunch menu · Grill Station", 950, [.halal]),
-            genItem("wc-i1-4", "wc-grill-station", "Local Roasted Sweet Potatoes", "From today's lunch menu · Grill Station", 950, [.halal]),
-            genItem("wc-i1-5", "wc-grill-station", "Roasted Zucchini", "From today's lunch menu · Grill Station", 950, [.halal]),
+            genItem("wc-i1-4", "wc-grill-station", "Roasted Cauliflower", "From today's lunch menu · Grill Station", 950, [.halal, .vegetarian]),
+            genItem("wc-i1-5", "wc-grill-station", "Sauteed Mushrooms", "From today's lunch menu · Grill Station", 950, []),
+            genItem("wc-i1-6", "wc-grill-station", "Steamed Broccoli", "From today's lunch menu · Grill Station", 950, [.halal]),
         ]),
         MenuCategory(id: "wc-desserts", locationId: "d0000000-0000-4000-8000-000000000001", name: "Desserts", sortOrder: 2, items: [
             genItem("wc-i2-0", "wc-desserts", "Orange Brownie", "From today's lunch menu · Desserts", 350, [.vegetarian]),
@@ -120,7 +121,7 @@ enum GeneratedUMassCatalog {
             genItem("wc-i7-0", "wc-mediterranean", "Basil Pesto Sauce", "From today's lunch menu · Mediterranean", 995, [.vegetarian]),
             genItem("wc-i7-1", "wc-mediterranean", "Fettuccini Pasta", "From today's lunch menu · Mediterranean", 995, [.halal]),
             genItem("wc-i7-2", "wc-mediterranean", "Fresh Grated Parmesan Cheese", "From today's lunch menu · Mediterranean", 995, [.halal, .vegetarian]),
-            genItem("wc-i7-3", "wc-mediterranean", "Herb Rstd Honeynut Squash", "From today's lunch menu · Mediterranean", 995, [.halal]),
+            genItem("wc-i7-3", "wc-mediterranean", "Local Roasted Sweet Potatoes", "From today's lunch menu · Mediterranean", 995, [.halal]),
             genItem("wc-i7-4", "wc-mediterranean", "Marinara Sauce", "From today's lunch menu · Mediterranean", 995, [.halal]),
             genItem("wc-i7-5", "wc-mediterranean", "Pasta e Fagioli (Pork, Chicken)", "From today's lunch menu · Mediterranean", 995, []),
             genItem("wc-i7-6", "wc-mediterranean", "Sausage Pepperonata", "From today's lunch menu · Mediterranean", 995, []),
@@ -141,12 +142,12 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "wc-latino-1", locationId: "d0000000-0000-4000-8000-000000000001", name: "Latino 1", sortOrder: 9, items: [
             genItem("wc-i9-0", "wc-latino-1", "Arroz Con Guandules", "From today's lunch menu · Latino 1", 875, []),
-            genItem("wc-i9-1", "wc-latino-1", "Calabaza y Espinaca al Chipotle", "From today's lunch menu · Latino 1", 875, [.halal]),
-            genItem("wc-i9-2", "wc-latino-1", "Homemade Guacamole", "From today's lunch menu · Latino 1", 875, [.halal]),
-            genItem("wc-i9-3", "wc-latino-1", "Puerto Rican Pernil (Pork)", "From today's lunch menu · Latino 1", 875, []),
-            genItem("wc-i9-4", "wc-latino-1", "Salvadoran Mac Salad w/Ham (Pork)", "From today's lunch menu · Latino 1", 875, []),
-            genItem("wc-i9-5", "wc-latino-1", "Sibley's Pico de Gallo", "From today's lunch menu · Latino 1", 875, [.halal]),
-            genItem("wc-i9-6", "wc-latino-1", "Yuca al Ajillo", "From today's lunch menu · Latino 1", 875, [.halal, .vegetarian]),
+            genItem("wc-i9-1", "wc-latino-1", "Corn w/Red Peppers", "From today's lunch menu · Latino 1", 875, [.halal]),
+            genItem("wc-i9-2", "wc-latino-1", "Fried Yuca Fries", "From today's lunch menu · Latino 1", 875, [.vegetarian]),
+            genItem("wc-i9-3", "wc-latino-1", "Homemade Guacamole", "From today's lunch menu · Latino 1", 875, [.halal]),
+            genItem("wc-i9-4", "wc-latino-1", "Puerto Rican Pernil (Pork)", "From today's lunch menu · Latino 1", 875, []),
+            genItem("wc-i9-5", "wc-latino-1", "Salvadoran Mac Salad w/Ham (Pork)", "From today's lunch menu · Latino 1", 875, []),
+            genItem("wc-i9-6", "wc-latino-1", "Sibley's Pico de Gallo", "From today's lunch menu · Latino 1", 875, [.halal]),
         ]),
     ]
 
@@ -396,9 +397,9 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "hm-street-food", locationId: "d0000000-0000-4000-8000-000000000004", name: "Street Food", sortOrder: 13, items: [
             genItem("hm-i13-0", "hm-street-food", "Mei Fun Noodles", "From today's lunch menu · Street Food", 995, [.halal, .vegetarian]),
-            genItem("hm-i13-1", "hm-street-food", "Stir Fried Vegetables w/Sesame", "From today's lunch menu · Street Food", 995, [.halal]),
-            genItem("hm-i13-2", "hm-street-food", "Sweet Chili Masala Pork Ribs", "From today's lunch menu · Street Food", 995, []),
-            genItem("hm-i13-3", "hm-street-food", "Tofu w/Spicy Chili Sauce (Shrimp)", "From today's lunch menu · Street Food", 995, [.halal]),
+            genItem("hm-i13-1", "hm-street-food", "Spicy Szechuan Pork", "From today's lunch menu · Street Food", 995, []),
+            genItem("hm-i13-2", "hm-street-food", "Spicy Tofu & Vegetable Stir Fry", "From today's lunch menu · Street Food", 995, [.halal]),
+            genItem("hm-i13-3", "hm-street-food", "Stir Fried Vegetables w/Sesame", "From today's lunch menu · Street Food", 995, [.halal]),
             genItem("hm-i13-4", "hm-street-food", "Vegetable Spring Rolls", "From today's lunch menu · Street Food", 995, [.vegetarian]),
         ]),
     ]
