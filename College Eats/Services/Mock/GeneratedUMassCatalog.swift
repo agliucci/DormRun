@@ -80,7 +80,7 @@ enum GeneratedUMassCatalog {
             genItem("wc-i1-1", "wc-grill-station", "Halal Burger Patty", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-2", "wc-grill-station", "Hand Cut Sweet Potato Fries", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
             genItem("wc-i1-3", "wc-grill-station", "Jerk Chicken Thigh", "From today's lunch menu · Grill Station", 950, [.halal]),
-            genItem("wc-i1-4", "wc-grill-station", "Roasted Cauliflower", "From today's lunch menu · Grill Station", 950, [.halal, .vegetarian]),
+            genItem("wc-i1-4", "wc-grill-station", "Roasted Cauliflower", "From today's lunch menu · Grill Station", 950, [.halal]),
             genItem("wc-i1-5", "wc-grill-station", "Sauteed Mushrooms", "From today's lunch menu · Grill Station", 950, []),
             genItem("wc-i1-6", "wc-grill-station", "Steamed Broccoli", "From today's lunch menu · Grill Station", 950, [.halal]),
         ]),
@@ -167,7 +167,7 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "fr-vegetables", locationId: "d0000000-0000-4000-8000-000000000002", name: "Vegetables", sortOrder: 3, items: [
             genItem("fr-i3-0", "fr-vegetables", "Herb Rstd Honeynut Squash", "From today's lunch menu · Vegetables", 875, [.halal]),
-            genItem("fr-i3-1", "fr-vegetables", "Steamed Broccoli", "From today's lunch menu · Vegetables", 875, [.halal, .vegetarian]),
+            genItem("fr-i3-1", "fr-vegetables", "Steamed Broccoli", "From today's lunch menu · Vegetables", 875, [.halal]),
         ]),
         MenuCategory(id: "fr-grill-station", locationId: "d0000000-0000-4000-8000-000000000002", name: "Grill Station", sortOrder: 4, items: [
             genItem("fr-i4-0", "fr-grill-station", "Grilled Cheese Sandwich", "From today's lunch menu · Grill Station", 950, [.vegetarian]),
@@ -245,8 +245,7 @@ enum GeneratedUMassCatalog {
             genItem("bk-i0-1", "bk-soups", "Tomato Bisque Soup", "From today's lunch menu · Soups", 450, [.halal, .vegetarian]),
         ]),
         MenuCategory(id: "bk-entrees", locationId: "d0000000-0000-4000-8000-000000000003", name: "Entrees", sortOrder: 1, items: [
-            genItem("bk-i1-0", "bk-entrees", "Salmon w/Aji Verde & Salsa Criolla", "From today's lunch menu · Entrees", 875, [.halal]),
-            genItem("bk-i1-1", "bk-entrees", "Taco Casserole (Spare Beef)", "From today's lunch menu · Entrees", 875, []),
+            genItem("bk-i1-0", "bk-entrees", "Taco Casserole (Spare Beef)", "From today's lunch menu · Entrees", 875, []),
         ]),
         MenuCategory(id: "bk-starches", locationId: "d0000000-0000-4000-8000-000000000003", name: "Starches", sortOrder: 2, items: [
             genItem("bk-i2-0", "bk-starches", "Roasted Ancho Chili Butternut", "From today's lunch menu · Starches", 875, [.halal]),
@@ -324,7 +323,7 @@ enum GeneratedUMassCatalog {
         ]),
         MenuCategory(id: "hm-vegetables", locationId: "d0000000-0000-4000-8000-000000000004", name: "Vegetables", sortOrder: 3, items: [
             genItem("hm-i3-0", "hm-vegetables", "Maple Cranberry Brussels Sprouts", "From today's lunch menu · Vegetables", 875, [.halal]),
-            genItem("hm-i3-1", "hm-vegetables", "Steamed Broccoli", "From today's lunch menu · Vegetables", 875, [.halal, .vegetarian]),
+            genItem("hm-i3-1", "hm-vegetables", "Steamed Broccoli", "From today's lunch menu · Vegetables", 875, [.halal]),
         ]),
         MenuCategory(id: "hm-grill-station", locationId: "d0000000-0000-4000-8000-000000000004", name: "Grill Station", sortOrder: 4, items: [
             genItem("hm-i4-0", "hm-grill-station", "Grilled Chicken Breast", "From today's lunch menu · Grill Station", 950, [.halal]),
