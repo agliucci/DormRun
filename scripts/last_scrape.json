@@ -2,24 +2,24 @@
   "buildings": 51,
   "menus": {
     "worcester": {
-      "meal": "Lunch",
-      "stations": 10,
-      "items": 56
+      "meal": "Late Night",
+      "stations": 2,
+      "items": 2
     },
     "franklin": {
       "meal": "Lunch",
-      "stations": 14,
-      "items": 52
+      "stations": 0,
+      "items": 0
     },
     "berkshire": {
       "meal": "Lunch",
-      "stations": 11,
-      "items": 35
+      "stations": 0,
+      "items": 0
     },
     "hampshire": {
       "meal": "Lunch",
-      "stations": 14,
-      "items": 55
+      "stations": 0,
+      "items": 0
     }
   }
 }
